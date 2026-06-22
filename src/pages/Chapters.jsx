@@ -1,6 +1,6 @@
 import { useParams } from "react-router-dom";
 import notesData from "../data/notesData";
-import Breadcrumbs from "../components/Breadcrumbs";
+import BreadCrumbs from "../components/BreadCrumbs";
 
 function Chapters() {
  const { classId, stream, subject } = useParams();
@@ -14,7 +14,7 @@ console.log({ classId, stream, subject });
   return (
     <div className="max-w-7xl mx-auto px-6 py-16">
 
-      <Breadcrumbs />
+      <BreadCrumbs />
 
       <h1 className="text-4xl font-bold mb-2">
         {subject
